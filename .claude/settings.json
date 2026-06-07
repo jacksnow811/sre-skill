@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "grafana-skills": {
+      "source": {
+        "source": "github",
+        "repo": "grafana/skills"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "grafana-core@grafana-skills": true
+  }
+}
